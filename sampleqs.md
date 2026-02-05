@@ -16,7 +16,7 @@ an image file
 
 manually entered data
 
-// A webpage or an existing document, such as a text file containing question and answer pairs, can be used to generate a knowledge base. You can also manually enter the knowledge base question-and-answer pairs. You cannot directly use an image or an audio file to import a knowledge base.
+<!-- A webpage or an existing document, such as a text file containing question and answer pairs, can be used to generate a knowledge base. You can also manually enter the knowledge base question-and-answer pairs. You cannot directly use an image or an audio file to import a knowledge base.  -->
 
 [ A nswer choice] use plugins to provide end users with the ability to get help with common tasks from a generative AI model.
 
